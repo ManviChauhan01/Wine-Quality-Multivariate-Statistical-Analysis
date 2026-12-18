@@ -1,0 +1,5 @@
+            Df  Pillai approx F num Df den Df    Pr(>F)    
+wine_type    1 0.86158   3669.6     11   6485 < 2.2e-16 ***
+Residuals 6495                                             
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

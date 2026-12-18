@@ -1,0 +1,30 @@
+
+Call:
+lm(formula = model_formula, data = model_df)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-3.7796 -0.4671 -0.0444  0.4561  3.0211 
+
+Coefficients:
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)             1.044e+02  1.410e+01   7.401 1.52e-13 ***
+`fixed acidity`         8.507e-02  1.576e-02   5.396 7.05e-08 ***
+`volatile acidity`     -1.492e+00  8.135e-02 -18.345  < 2e-16 ***
+`citric acid`          -6.262e-02  7.972e-02  -0.786   0.4322    
+`residual sugar`        6.244e-02  5.934e-03  10.522  < 2e-16 ***
+chlorides              -7.573e-01  3.344e-01  -2.264   0.0236 *  
+`free sulfur dioxide`   4.937e-03  7.662e-04   6.443 1.25e-10 ***
+`total sulfur dioxide` -1.403e-03  3.237e-04  -4.333 1.49e-05 ***
+density                -1.039e+02  1.434e+01  -7.248 4.71e-13 ***
+pH                      4.988e-01  9.058e-02   5.506 3.81e-08 ***
+sulphates               7.217e-01  7.624e-02   9.466  < 2e-16 ***
+alcohol                 2.227e-01  1.807e-02  12.320  < 2e-16 ***
+wine_type_red           3.613e-01  5.675e-02   6.367 2.06e-10 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.7331 on 6484 degrees of freedom
+Multiple R-squared:  0.2965,	Adjusted R-squared:  0.2952 
+F-statistic: 227.8 on 12 and 6484 DF,  p-value: < 2.2e-16
+

@@ -1,0 +1,12 @@
+"variable","lower_fence","upper_fence","flagged_n"
+"fixed acidity",4.45,9.65,357
+"volatile acidity",-0.025,0.655,377
+"citric acid",0.04,0.6,509
+"residual sugar",-7.65,17.55,118
+"chlorides",-0.00250000000000001,0.1055,286
+"free sulfur dioxide",-19,77,62
+"total sulfur dioxide",-41.5,274.5,10
+"density",0.985365,1.003965,3
+"pH",2.795,3.635,73
+"sulphates",0.175,0.855,191
+"alcohol",6.8,14,3

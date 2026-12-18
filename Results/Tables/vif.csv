@@ -1,0 +1,13 @@
+"predictor","vif"
+"`fixed acidity`",5.0483484407055
+"`volatile acidity`",2.16815927806147
+"`citric acid`",1.62215070371521
+"`residual sugar`",9.63465334451926
+"chlorides",1.65934171186189
+"`free sulfur dioxide`",2.23569300912836
+"`total sulfur dioxide`",4.04589944832823
+"density",22.3372228483039
+"pH",2.56377580415141
+"sulphates",1.55580725283959
+"alcohol",5.61685739624208
+"wine_type_red",7.22446740133219
